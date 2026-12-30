@@ -1,5 +1,5 @@
 def ft_hello_garden() -> None:
-    print("Hello Garden")
+    print("Hello, Garden Community!")
 
 # print("Su anki __name__ degerim:", __name__)
 
